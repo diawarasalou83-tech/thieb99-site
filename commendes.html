@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Thieb de A</title>
+</head>
+<body>
+    <style>
+
+        body{
+            background-color: aqua;
+        }
+    </style>
+
+    <h1>Bienvenue chez Alima 🍲</h1>
+
+    <h3>Choisis ton plat :</h3>
+
+    <select id="plat">
+        <option value="poisson">Thieb poisson</option>
+        <option value="poulet">Thieb poulet</option>
+        <option value="viande">Thieb viande</option>
+    </select>
+
+    <br><br>
+
+    <button onclick="commander()">Commander</button>
+    <a href="https://wa.me/+22373994741" target="_blank">
+     Commander sur WhatsApp
+    </a>
+
+    <script>
+        function commander() {
+            let choix = document.getElementById("plat").value;
+
+            if (choix === "poisson") {
+                alert("Tu as commandé un Thieb poisson 🐟");
+            } else if (choix === "poulet") {
+                alert("Tu as commandé un Thieb poulet 🍗");
+            } else if (choix === "viande") {
+                alert("Tu as commandé un Thieb viande 🥩");
+            }
+        }
+        
+        
+    </script>
+
+</body>
+</html>
